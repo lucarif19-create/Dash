@@ -1,0 +1,31 @@
+# ===== Python / Flask =====
+__pycache__/
+*.py[cod]
+*.so
+venv/
+*.egg-info/
+
+# ===== Android / AIDE =====
+build/
+.gradle/
+local.properties
+*.iml
+*.apk
+*.aab
+.DS_Store
+
+# ===== Termux / Local Brain (NEVER UPLOAD) =====
+llama.cpp/
+*.gguf
+*.bin
+memory.db
+json.gbnf
+
+# ===== Termux Home Junk (the stuff that leaked) =====
+.ssh/
+.cache/
+.npm/
+.termux/
+.bash_history
+.lesshst
+sprintboard/
